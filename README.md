@@ -79,21 +79,16 @@
 dotnet build
 
 # Запуск с линейным роутером
-```bash
 dotnet run LinearRouter
 
 # Запуск с Trie-роутером
-```bash
 dotnet run TrieRouter
 
 # Запуск с модулем бенчмаркинга (требует LinearRouter)
-```bash
 dotnet run LinearRouter Benchmark
 
 # Запуск всех модулей
-```bash
 dotnet run LinearRouter TrieRouter Benchmark
 
 # Benchmark требует LinearRouter, но он не загружен
-```bash
 dotnet run Benchmark
